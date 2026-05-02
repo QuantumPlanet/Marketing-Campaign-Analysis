@@ -1,0 +1,7 @@
+# Install the GPU build of torch separately (see README), e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# so pip does not fall back to the CPU-only wheel from PyPI.
+torch>=2.0
+transformers>=4.30
+accelerate>=0.20
+sentencepiece>=0.1.99

@@ -1,0 +1,37 @@
+{
+  "raw_train_size": 8400,
+  "clean_train_size": 6148,
+  "raw_validation_size": 1800,
+  "clean_validation_size": 1337,
+  "test_size": 1800,
+  "train_distribution": {
+    "Positive": 2726,
+    "Negative": 2540,
+    "Neutral": 882
+  },
+  "validation_distribution": {
+    "Positive": 581,
+    "Negative": 561,
+    "Neutral": 195
+  },
+  "test_distribution": {
+    "Negative": 728,
+    "Positive": 726,
+    "Neutral": 346
+  },
+  "text_length": {
+    "count": 6148.0,
+    "mean": 117.81685100845803,
+    "std": 15.864245205658605,
+    "min": 68.0,
+    "25%": 107.0,
+    "50%": 118.0,
+    "75%": 129.0,
+    "max": 181.0
+  },
+  "sentiment_score_by_label": {
+    "Negative": -0.6766491732283465,
+    "Neutral": 2.0521541950113244e-05,
+    "Positive": 0.671880667644901
+  }
+}

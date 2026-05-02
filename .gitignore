@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editor / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Secrets ---
+.env
+dashboard/.env
+*.env.local
+
+# --- Runtime ---
+dashboard/logs/
+*.log
+*.pid
+
+# --- Generated data caches (regeneratable from ETL) ---
+dashboard/data/social_posts_enriched.parquet
+
+# --- Large model weights / training data (exceed GitHub 100 MB single-file limit) ---
+aspect_based_sentiment/best_absa_model.bin
+sentiment_analysis/artifacts/transformer_sentiment_model/
+sentiment_analysis/artifacts/transformer_sentiment_model/**
+topic_classification/data/twcs.csv
+
+# --- Excel temporary lock files ---
+~$*.xlsx
+.~*.xlsx
+
+# --- Jupyter checkpoints ---
+.ipynb_checkpoints/

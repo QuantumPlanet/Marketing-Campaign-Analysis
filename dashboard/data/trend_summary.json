@@ -1,0 +1,118 @@
+{
+  "source": "D:\\Master\\Sem2\\ARIN7102\\group project\\trend_prediction - Wang Yining\\predictive_analysis_report.txt",
+  "model_performance": [
+    {
+      "dimension": "brand_name",
+      "target_variable": "post_volume",
+      "best_model": "Linear Regression",
+      "final_test_r2": 0.990598,
+      "features_used": 24
+    },
+    {
+      "dimension": "brand_name",
+      "target_variable": "avg_sentiment_score",
+      "best_model": "Support Vector Regressor",
+      "final_test_r2": -0.005123,
+      "features_used": 24
+    },
+    {
+      "dimension": "platform",
+      "target_variable": "post_volume",
+      "best_model": "Linear Regression",
+      "final_test_r2": 0.998927,
+      "features_used": 24
+    },
+    {
+      "dimension": "platform",
+      "target_variable": "avg_sentiment_score",
+      "best_model": "Gradient Boosting",
+      "final_test_r2": 0.041708,
+      "features_used": 24
+    },
+    {
+      "dimension": "product_name",
+      "target_variable": "post_volume",
+      "best_model": "Gradient Boosting",
+      "final_test_r2": 0.985325,
+      "features_used": 24
+    },
+    {
+      "dimension": "product_name",
+      "target_variable": "avg_sentiment_score",
+      "best_model": "Support Vector Regressor",
+      "final_test_r2": 0.001262,
+      "features_used": 24
+    },
+    {
+      "dimension": "campaign_name",
+      "target_variable": "post_volume",
+      "best_model": "Linear Regression",
+      "final_test_r2": 0.990346,
+      "features_used": 24
+    },
+    {
+      "dimension": "campaign_name",
+      "target_variable": "avg_sentiment_score",
+      "best_model": "Random Forest",
+      "final_test_r2": -0.130799,
+      "features_used": 24
+    }
+  ],
+  "thresholds": {
+    "sentiment_q25_low": -0.014,
+    "sentiment_q75_high": 0.01,
+    "volume_q75_high": 53.623
+  },
+  "key_findings": {
+    "total_combinations": 11765,
+    "high_risk_count": 5995,
+    "high_opportunity_count": 5770
+  },
+  "top_sentiment_combinations": [
+    {
+      "brand": "Coca-Cola",
+      "product": "Nest Thermostat",
+      "platform": "Instagram",
+      "campaign": "PowerRelease",
+      "sentiment": 0.05
+    },
+    {
+      "brand": "Coca-Cola",
+      "product": "Nest Thermostat",
+      "platform": "Twitter",
+      "campaign": "PowerRelease",
+      "sentiment": 0.05
+    },
+    {
+      "brand": "Coca-Cola",
+      "product": "Nest Thermostat",
+      "platform": "Reddit",
+      "campaign": "PowerRelease",
+      "sentiment": 0.05
+    }
+  ],
+  "bottom_sentiment_combinations": [
+    {
+      "brand": "Coca-Cola",
+      "product": "Samba",
+      "platform": "Instagram",
+      "campaign": "CustomerFirst",
+      "sentiment": -0.04
+    },
+    {
+      "brand": "Coca-Cola",
+      "product": "Samba",
+      "platform": "Twitter",
+      "campaign": "CustomerFirst",
+      "sentiment": -0.04
+    },
+    {
+      "brand": "Coca-Cola",
+      "product": "Samba",
+      "platform": "Reddit",
+      "campaign": "CustomerFirst",
+      "sentiment": -0.04
+    }
+  ],
+  "parsed_combination_rows": 11765
+}

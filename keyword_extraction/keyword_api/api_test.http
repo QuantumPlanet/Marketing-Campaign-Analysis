@@ -1,0 +1,11 @@
+GET http://127.0.0.1:8000/health
+
+###
+
+POST http://127.0.0.1:8000/extract
+Content-Type: application/json
+
+{
+  "text": "This dress is very comfortable and soft. Great quality for the price.",
+  "top_n": 5
+}
